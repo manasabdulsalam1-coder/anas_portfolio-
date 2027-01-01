@@ -26,59 +26,6 @@ body {
 
 h1, h2, h3 { font-family: 'Orbitron', sans-serif; letter-spacing: 0.02em; line-height: 1.1; }
 
-/* ===== Intro Screen ===== */
-.intro {
-  position: fixed;
-  inset: 0;
-  background: #05060a;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  z-index: 9999;
-  transition: opacity 0.8s ease, visibility 0.8s ease;
-}
-
-.intro.hidden { opacity: 0; visibility: hidden; }
-
-.intro-text {
-  font-family: 'Orbitron', sans-serif;
-  font-size: 2rem;
-  font-weight: 700;
-  letter-spacing: 0.3em;
-  display: flex;
-  gap: 0.8rem;
-  margin-bottom: 2rem;
-}
-
-.intro-line { opacity: 0; animation: fadeInLine 0.6s ease forwards; }
-.intro-line.accent { color: var(--accent); animation-delay: 0.4s; }
-.intro-line:first-child { animation-delay: 0.1s; }
-
-@keyframes fadeInLine {
-  from { opacity: 0; transform: translateY(10px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-
-.intro-bar {
-  width: 200px;
-  height: 3px;
-  background: rgba(255,255,255,0.1);
-  border-radius: 2px;
-  overflow: hidden;
-}
-
-.intro-bar-fill {
-  height: 100%;
-  width: 0;
-  background: linear-gradient(90deg, var(--accent), var(--accent-2));
-  animation: loadBar 1.8s ease forwards 0.6s;
-}
-
-@keyframes loadBar {
-  to { width: 100%; }
-}
-
 /* ===== Scanlines ===== */
 .scanlines {
   position: fixed;
@@ -680,7 +627,6 @@ h1, h2, h3 { font-family: 'Orbitron', sans-serif; letter-spacing: 0.02em; line-h
   .about-avatar { margin: 0 auto; }
   .section { padding: 4rem 1.2rem; }
   .section-title { font-size: 1.6rem; }
-  .intro-text { font-size: 1.3rem; }
 }
 
 @media (max-width: 480px) {
