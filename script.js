@@ -1,13 +1,6 @@
 // ===== Mark JS as ready =====
 document.body.classList.add("js-ready");
 
-// ===== Intro Screen =====
-window.addEventListener("load", () => {
-  setTimeout(() => {
-    document.getElementById("intro").classList.add("hidden");
-  }, 2200);
-});
-
 // ===== Hero Typing Effect =====
 const typedEl = document.getElementById("typed");
 
